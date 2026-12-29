@@ -50,7 +50,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
         <!-- Dépendances tierces (Lombok est géré par le parent Spring Boot) -->
-        <mapstruct.version>1.6.3</mapstruct.version>
+        <mapstruct.version>1.7.0</mapstruct.version>
         <springdoc.version>3.3.0</springdoc.version>
 
         <!-- Tests -->
